@@ -1,0 +1,5 @@
+#EXTINF:-1 tvg-logo="https://img.monomax.me/tPJw5nm3Cgjx9KSjNJQpuVH1Tp0=/0x630/dspmybbtch7bd.cloudfront.net/matches/n1i3hdMh0t4bIbOcnP3Wo9lVaMaWwu8gqF0NiD34.png" group-title="พรีเมียร์ลีก อังกฤษ",(4K) ท็อตแน่ม ฮ็อทสเปอร์ vs อาร์เซนอล
+#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"1c95c8920701cb95345beaebd8b088b1":"09c00d634f283c41b8e5c759cb12e2ef","4c28269152fcab9afe0a2f024a9e0ef7":"29a0b496aa53879dccdc07314786dcad","75416c214f2ff658be22b739303f1822":"aca14c23abda0f85ab53c1a9e5470899","c4b41d2493da1acdf4b5b96b5c2b5bcf":"aec2106a57f73cc0a101ce1de90f25e2"}
+https://abhotfxaaaaaaaamaaaaaaaaaaaaa.live-sport-14.monomax.me/sports14/dash/index.mpd?aws.manifestfilter=video_codec:h265&manifest_filter=video_codec:H265
