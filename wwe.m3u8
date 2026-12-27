@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-ALLOW-CACHE:YES
+
+#EXT-X-STREAM-INF:BANDWIDTH=2800000,NAME="xxx"
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmN-LVWRrZjCc7tALQAmaxpVKera0g2PQFw0Dfa45AhQ&s=10
